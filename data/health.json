@@ -1,326 +1,326 @@
 {
- "generated": "2027-01-01T14:59:36Z",
+ "generated": "2027-01-02T13:46:39Z",
  "fail_limit": 3,
  "sources": {
   "air-lhr-fr24": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "air-lga-fr24": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "air-ace-fr24": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "air-sxm-fr24": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Flightradar24",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "air-las-fr24": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Flightradar24",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "air-msy-fr24": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Flightradar24",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "air-jqa-greenland": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Greenland Airports Live: North",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "air-mex-skyline": {
    "state": "unavailable",
    "result": "gone",
    "detail": "oEmbed 404: video removed or private",
-   "checked": "2027-01-01T14:59:36Z",
-   "consecutive_failures": 68,
+   "checked": "2027-01-02T13:46:39Z",
+   "consecutive_failures": 69,
    "last_ok": "2026-10-24T11:04:59Z"
   },
   "air-yul-moore": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-rtm-margriet": {
    "state": "embed_disabled",
    "result": "embed_disabled",
    "detail": "oEmbed 403: owner does not allow embedding",
-   "checked": "2027-01-01T14:59:36Z",
-   "consecutive_failures": 67,
+   "checked": "2027-01-02T13:46:39Z",
+   "consecutive_failures": 68,
    "last_ok": "2026-10-25T11:34:11Z"
   },
   "sea-rtm-amazone": {
    "state": "embed_disabled",
    "result": "embed_disabled",
    "detail": "oEmbed 403: owner does not allow embedding",
-   "checked": "2027-01-01T14:59:36Z",
-   "consecutive_failures": 2,
+   "checked": "2027-01-02T13:46:39Z",
+   "consecutive_failures": 3,
    "last_ok": "2026-12-30T14:22:59Z"
   },
   "sea-dub-bay": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Dublin Port",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-dub-liffey": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Dublin Port",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-hel-west-s": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Port of Helsinki",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-hel-west-n": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Port of Helsinki",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-ncl-harbour": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Port of Newcastle",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-kiel-holtenau": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · livespotting",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-brunsbuettel": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · livespotting",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-ham-altona": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · livespotting",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-dlh-canal": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Duluth Harbor Cam",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-sai-chile": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-sin-tanjongpagar": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-syd-harbour": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-sty-ferry": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "sea-usace-l15": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-ams-cs-2": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-ams-cs-1": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-york-roc": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-prg-hln": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · SlowTV",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-tmp-railcam": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Railcam Finland",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-tyo-hamamatsucho": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · 共同通信LiveCamera",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-tyo-shinjuku": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · 【LIVE】東京 新宿 鉄道 ライブ Tokyo Shinjuku Live Ch",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-kyo-station": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · JR京都駅ライブカメラ(JR Kyoto Station LiveCam)",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-koriyama-shinkansen": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · 東北新幹線 アルファライブ",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-rev-bc": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Virtual Railfan",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "rail-anc-ak": {
    "state": "ok",
    "result": "ok",
    "detail": "embeddable · Virtual Railfan",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "data-ais-helsinki": {
    "state": "ok",
    "result": "ok",
-   "detail": "38 records",
-   "checked": "2027-01-01T14:59:36Z",
+   "detail": "39 records",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "data-rail-hki": {
    "state": "ok",
    "result": "ok",
    "detail": "8 records",
-   "checked": "2027-01-01T14:59:36Z",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "data-rail-fi-gps": {
    "state": "ok",
    "result": "ok",
-   "detail": "134 records",
-   "checked": "2027-01-01T14:59:36Z",
+   "detail": "136 records",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   },
   "still-oulunsalo-ferry": {
    "state": "ok",
    "result": "ok",
-   "detail": "image 216 KB",
-   "checked": "2027-01-01T14:59:36Z",
+   "detail": "image 207 KB",
+   "checked": "2027-01-02T13:46:39Z",
    "consecutive_failures": 0,
-   "last_ok": "2027-01-01T14:59:36Z"
+   "last_ok": "2027-01-02T13:46:39Z"
   }
  }
 }
